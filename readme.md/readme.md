@@ -1,1 +1,1 @@
-Dashboard feature added
+Dashboard version 3
